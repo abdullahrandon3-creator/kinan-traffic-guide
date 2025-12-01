@@ -1,0 +1,240 @@
+/*
+=================================================
+  General Styling (English - LTR) - FINAL DARK MODE
+=================================================
+*/
+
+:root {
+    /* Base Colors - Adjusted for Dark Mode */
+    --primary-color: #4da6ff;     /* Brighter Blue */
+    --secondary-color: #4caf50;    /* Bright Green for Safety */
+    --danger-color: #ff5252;      /* Bright Red for Danger */
+    --warning-color: #ffd740;     /* Bright Yellow for Warning */
+    --text-color: #f8f9fa;        /* Light text on dark background */
+    --background-main: #121212;   /* Very Dark Background */
+    --background-section: #1e1e1e; /* Darker section background */
+    --background-header-footer: #0a0a0a; /* Almost black */
+    --border-color: #333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    direction: ltr;
+    text-align: left;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-main);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+ul {
+    list-style: none;
+}
+
+/*
+=================================================
+  Header & Navigation
+=================================================
+*/
+
+header {
+    background-color: var(--background-header-footer);
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8em;
+}
+
+nav ul {
+    display: flex;
+}
+
+nav ul li {
+    margin-right: 20px; 
+}
+
+nav ul li a {
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: var(--primary-color);
+}
+
+/*
+=================================================
+  Main Content
+=================================================
+*/
+
+main {
+    padding: 20px 5%;
+}
+
+section {
+    padding: 40px 0;
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+section h2, section h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    border-left: 4px solid var(--primary-color); 
+    padding-left: 10px; 
+}
+
+/* Hero Section */
+.hero {
+    background-color: var(--background-section);
+    padding: 60px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.hero h2 {
+    color: var(--secondary-color);
+    font-size: 2.5em;
+    border: none;
+    padding-left: 0;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--danger-color);
+    color: var(--background-main);
+    padding: 12px 30px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #ff7878;
+}
+
+/*
+=================================================
+  Accident Showcase (Images)
+=================================================
+*/
+
+#statistics-showcase {
+    background-color: #383111; 
+    border-left: 5px solid var(--warning-color); 
+    padding: 40px 5%;
+}
+
+#statistics-showcase h3 {
+    color: var(--danger-color);
+    border: none;
+    text-align: center;
+}
+
+.image-gallery {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap; 
+    margin-top: 25px;
+}
+
+.accident-item {
+    width: 250px;
+    text-align: center;
+    background: var(--background-section);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6);
+}
+
+.accident-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.accident-item p {
+    color: var(--danger-color);
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/*
+=================================================
+  Prevention Sections
+=================================================
+*/
+
+.prevention-section {
+    background-color: var(--background-section);
+    border: 1px solid var(--border-color);
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.prevention-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.8);
+}
+
+.prevention-section h3 {
+    color: var(--secondary-color); 
+    border-left: 4px solid var(--secondary-color);
+    margin-bottom: 15px;
+}
+
+.prevention-section ul {
+    padding-left: 20px;
+}
+
+.prevention-section ul li {
+    list-style-type: '✔ '; 
+    margin-bottom: 10px;
+}
+
+/*
+=================================================
+  Footer
+=================================================
+*/
+
+footer {
+    background-color: var(--background-header-footer);
+    color: white;
+    text-align: center;
+    padding: 20px 5%;
+    margin-top: 40px;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.5);
+}
+
+#contact h4 {
+    color: var(--warning-color);
+    margin-bottom: 10px;
+}
